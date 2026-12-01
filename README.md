@@ -86,3 +86,4 @@ Both models were evaluated on the same held-out test set of 624 images. Accuracy
 - Kermany et al., *Identifying Medical Diagnoses and Treatable Diseases by Image-Based Deep Learning*, Cell (2018)
 - Rajpurkar et al., *CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning*, arXiv (2017)
 - He et al., *Deep Residual Learning for Image Recognition*, arXiv (2015)
+# PneumoniaDetection
